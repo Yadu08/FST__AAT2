@@ -33,6 +33,8 @@ cd aat2-evidence && node probe.cjs   # shows the defects in the AI draft
 cd ../server && npm test             # 20 regression tests
 ```
 
+See [Screenshots](#screenshots) for the running app and the evidence output.
+
 ## Objective
 
 Shorten a long URL to a short code, redirect visitors safely, and report what happened afterwards — clicks by day, referrer, device and browser.
@@ -90,6 +92,32 @@ Demo login after seeding: `admin@linknest.local` / `linknest@2026`.
 | GET | `/:code` | **Public** redirect (302), 410 expired/disabled, 404 unknown |
 
 Every route except the health check and the public redirect requires `Authorization: Bearer <token>`.
+
+## Screenshots
+
+### Sign in
+![Sign-in screen](screenshots/01-login.png)
+
+### Dashboard — totals and 14-day click chart
+![Dashboard](screenshots/02-dashboard.png)
+
+### Link management — create, search, copy, disable, delete
+![Links](screenshots/03-links.png)
+
+### Per-link analytics — daily clicks, referrers, devices, browsers
+![Analytics](screenshots/04-analytics.png)
+
+### Defect 1 fixed — a `javascript:` destination is refused
+![Validation](screenshots/05-validation.png)
+
+### Mobile view
+<img src="screenshots/06-mobile.png" alt="Dashboard at phone width" width="320">
+
+### AAT-2 evidence — defects found in the AI first draft
+![Probe output](screenshots/07-defects.png)
+
+### Regression suite — 20 tests passing
+![Tests](screenshots/08-tests.png)
 
 ## Project structure
 
