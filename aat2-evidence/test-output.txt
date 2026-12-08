@@ -1,0 +1,26 @@
+$ npm test
+
+ok 1 - codes are a fixed length and use an unambiguous alphabet
+ok 2 - collision rate over 200k codes is far below the draft's
+ok 3 - generateUniqueCode retries until the store has no match
+ok 4 - generateUniqueCode gives up rather than looping forever
+ok 5 - aliases are validated and reserved words are refused
+ok 6 - read-modify-write loses updates under concurrency
+ok 7 - a single delta operation records every visit
+ok 8 - the redirect controller increments with $inc, not find-then-save
+ok 9 - expiry is enforced in the query, not by comparing mixed types
+ok 10 - rejects javascript: and other non-web schemes
+ok 11 - accepts dot-free hosts the draft wrongly rejected
+ok 12 - normalises scheme case, host case and default ports
+ok 13 - upgrades a bare host to https instead of failing
+ok 14 - strips the fragment so one destination is stored one way
+ok 15 - rejects embedded credentials
+ok 16 - enforces a maximum length
+ok 17 - rejects empty input
+ok 18 - classifies the common device families
+ok 19 - prefers the more specific browser token
+ok 20 - referrers collapse to a host, and junk becomes direct
+# tests 20
+# pass 20
+# fail 0
+# duration_ms 339.414637
